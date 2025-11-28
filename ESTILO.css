@@ -1,0 +1,575 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.contenedor{
+    padding: 20px 0;
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    overflow: hidden;
+}
+
+.titulo{
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 60px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+header{
+    width: 100%;
+    height: 600px;
+
+    background: #001352;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #050781, #0e0588);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #210ec9, #3652f0); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+    background-size: cover;
+    background-attachment: fixed;
+    position: relative;
+}
+
+
+/* MENU */
+
+nav{
+    text-align: right;
+    padding: 30px 50px 0 0;
+}
+
+nav > a{
+    color: white;
+    font-weight: 300;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.menu{
+    width: 90%;
+    font-size: 40px;
+    max-width: 1000px;
+    margin: auto;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.menu > a{
+   display: block;
+}
+
+nav > a:hover{
+    text-decoration: underline;
+    background: #2217af;
+}
+
+header .textos-header{
+    display: flex;
+    height: 300px;
+    width: 100%;
+    align-items: center;
+    justify-content: center ;
+    flex-direction: column;
+    text-align: center;
+}
+
+.textos-header h1{
+    font-size: 90px;
+    color: white;
+    font-family:Verdana, Geneva, Tahoma, sans-serif
+}
+
+.textos-header h2{
+    font-size: 25px;
+    color: white;
+    font-weight: 300;
+    font-family:cursive;
+}
+
+
+
+/* WAVE index.html */
+
+.wave{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+
+
+/* PAGINA PRINCIPAL.html */
+ 
+.contenedor-sobre-nosotros{
+    display: flex;
+    justify-content: space-evenly;
+} 
+
+.imagen-about-us{
+    width: 48%;
+
+}
+
+.imagen-about-us-D{
+    width: 10%;
+
+}
+
+.sobre-nosotros .contenido-textos{
+    width: 48%;
+}
+
+.contenido-textos h3{
+    margin-bottom: 15px;
+
+}
+
+.contenido-textos h3 span{
+    background-color: #0556d1;
+    color: white;
+    border-radius: 50%;
+    display: inline-block;
+    text-align: center;
+    width: 30px;
+    height: 30px;
+    padding: 2px;
+    box-shadow: 0 0 6px 0 rgba(0, 0, 0, .5) ;
+    margin-right: 5px;
+    
+}
+
+.contenido-tex h3 span{
+    background-color: #0556d1;
+    color: white;
+    border-radius: 50%;
+    display: inline-block;
+    text-align: center;
+    width: 30px;
+    height: 30px;
+    padding: 2px;
+    box-shadow: 0 0 6px 0  rgba(0, 0, 0, .5) ;
+    margin-right: 5px;
+    
+}
+.contenido-tex h3{
+    color: white;
+}
+
+.contenido-textos p{
+    padding: 0px 0px 30px 15px;
+    font-weight: 300;
+    text-align: justify;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.contenido-tex p{
+    padding: 0px 0px 30px 15px;
+    font-weight: 300;
+    text-align: justify;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.emociones{
+    background: #3751e2;
+}
+
+
+figcaption{
+    color: #0746cf;
+}
+
+.contenido-texto p{
+    padding: 0px 0px 30px 15px;
+    font-weight: 300;
+    text-align: justify;
+    color: white;
+    margin-right: 20px;
+    margin-left: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+p.first::first-letter{
+    font-size: 3.2rem;
+    line-height: .7;
+    float: left;
+    padding-right: 8px ;
+    padding-top: 4px ;
+}
+
+.portafolio{
+    background: #0746cf;
+}
+
+.galeria-port{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.imagen-port{
+    width: 24%;
+    margin-bottom: 10px;
+    height: 280px;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    box-shadow: 0 0 6px 0 rgba(0, 0, 0, .5) ;
+    
+}
+
+.imagen-port > img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.hover-galeria{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    transform: scale(0);
+    background: #0003bd;
+    transition: tranform .5s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.hover-galeria img{
+    width: 100px;
+}
+
+.hover-galeria p{
+    color: white;
+}
+
+.imagen-port:hover .hover-galeria{
+    transform: scale(1);
+}
+
+
+/* PASOS */
+
+.Cards{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.cards .card{
+    background: #0003bd;
+    display: flex;
+    width: 46%;
+    height: 300px;
+    align-items: center;
+    justify-content: space-evenly;
+    border-radius: 5px;
+    box-shadow: 0 0 6px 0 rgba(0, 0, 0, .5) ;
+
+}
+
+.cards .card img{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border: 3px;
+    border-radius: 50%;
+    display: block;
+
+}
+
+.cards .card > .contenido-texto-card{
+    width: 50%;
+    color: rgb(255, 255, 255);
+
+}
+
+.cards .card > .contenido-texto-card p{
+    font-weight: 300;
+    padding-top: 10px;
+
+}
+
+
+/* FOOTER */
+
+footer{
+    background: #4b4ee9;
+    padding: 60px 0 30px 0;
+    margin: auto;
+    overflow: hidden;
+}
+
+.contenedor-footer{
+    display: flex;
+    width: 90%;
+    justify-content: space-evenly;
+    margin: auto;
+    padding-bottom: 50px;
+    border-bottom: 1px solid #ccc;
+}
+
+.content.foo{
+    text-align: center;
+}
+
+.content-foo h4{
+    color: white;
+    border-bottom: 3px solid #0034de;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.content-foo p{
+    color: white;
+}
+
+.titulo-final{
+    text-align: center;
+    font-size: 24px;
+    margin: 20px 0 0 0;
+    color: white;
+}
+.titulo-final h3{
+    color: white;
+}
+
+
+
+    .glosario-box {
+        max-width: 600px;
+        margin: auto;
+        background: white;
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.15);
+        border-left: 6px solid #4d8cff;
+        animation: fadeIn 1s ease-in-out;
+    }
+
+    dl {
+        margin: 0;
+    }
+
+    dt {
+        font-size: 22px;
+        color: #4d8cff;
+        font-weight: bold;
+        margin-top: 20px;
+    }
+
+    dd {
+        margin-left: 15px;
+        font-size: 18px;
+        color: #555;
+        margin-bottom: 10px;
+    }
+
+    @keyframes fadeIn {
+        from {opacity: 0; transform: translateY(-10px);}
+        to {opacity: 1; transform: translateY(0);}
+    }
+
+     .box {
+        background: #ffffff;
+        padding: 30px;
+        border-radius: 18px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        width: 350px;
+        text-align: center;
+        animation: fade 0.8s ease;
+         }
+
+ select {
+        width: 100%;
+        padding: 12px;
+        font-size: 18px;
+        border: 3px solid #3b82f6;
+        border-radius: 12px;
+        background: #f8fafc;
+        outline: none;
+        transition: 0.3s;
+        appearance: none;
+        cursor: pointer;
+    }
+
+    select:hover {
+        background: #e0f2fe;
+    }
+
+    optgroup {
+        font-size: 18px;
+        font-weight: bold;
+        color: #2563eb;
+        padding: 6px;
+    }
+
+    option {
+        font-size: 17px;
+        color: #1e293b;
+        padding: 6px;
+    }
+
+    @keyframes fade {
+        from {opacity: 0; transform: translateY(10px);}
+        to {opacity: 1; transform: translateY(0);}
+    }
+/* CAROUSEL */
+
+carousel-body {
+        font-family: Arial;
+        background: #ffffff;
+        height: 30vh;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+.carrusel {
+        width: 450px;
+        height: 260px;
+        overflow: hidden;
+        border-radius: 15px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        position: relative;
+    }
+
+    .imagenes {
+        display: flex;
+        width: 100%;
+        height: 100%;
+        transition: transform 1s ease;
+    }
+
+    .imagenes img {
+        width: 450px;
+        height: 260px;
+        object-fit: cover;
+    }
+
+    /* Puntos del carrusel */
+    .puntos {
+        position: absolute;
+        bottom: 10px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .puntos span {
+        display: inline-block;
+        width: 12px;
+        height: 12px;
+        margin: 4px;
+        background: #ffffffa0;
+        border-radius: 50%;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .puntos .activo {
+        background: #2563eb;
+        transform: scale(1.3);
+    }
+
+   .card-AGUA {
+        background: rgb(64, 62, 226);
+        padding: 20px;
+        border-radius: 20px;
+        box-shadow: 0 0 20px rgb(255, 255, 255);
+        text-align: center;
+        color: rgb(255, 255, 255);
+    }
+
+    canvas {
+        border: 3px solid #333;
+        border-radius: 10px;
+        background: #000000; /* agua turbia verdosa */
+    }
+
+   
+
+.card-TURBI {
+        background: rgb(64, 61, 231);
+        padding: 20px;
+        border-radius: 20px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.3);
+        text-align: center;
+        max-width: 450px;
+        color: rgba(2, 2, 2, 0.582);
+    }
+
+    figure {
+        margin: 0;
+    }
+
+    figure img {
+        width: 100%;
+        border-radius: 10px;
+        filter: url(#turbidez);
+    }
+
+    figcaption {
+        margin-top: 10px;
+        font-size: 18px;
+        font-weight: bold;
+        color: #ffffff;
+    }
+
+tender-box {
+        display: block;
+        width: 380px;
+        padding: 20px;
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.25);
+        text-align: center;
+    }
+
+    tender-box img {
+        width: 100%;
+        border-radius: 15px;
+        margin-bottom: 15px;
+    }
+
+    tender-box h2 {
+        margin: 0;
+        color: #2d4b2d;
+    }
+
+    tender-box p {
+        font-size: 16px;
+        line-height: 1.5;
+        color: #444;
+    }
+
+    tender-body {
+        background: #3e56df;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 50vh;
+        margin: 0;
+        font-family: Arial, sans-serif;
+    }
+
+    svg-body {
+        background: #2336e6;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        font-family: Arial, sans-serif;
+    }
+
+    svg-body h2 {
+        text-align: center;
+        color: #ffffff;
+        margin-bottom: 20px;
+    }

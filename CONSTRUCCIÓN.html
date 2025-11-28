@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AQUAMONITOR</title>
+    <link rel="stylesheet" href="ESTILO.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    
+</head>
+
+
+
+<body>
+    <header>
+
+
+<!-- MENU -->
+        
+        <nav class="Menu"> 
+            <a href="PAGINA-PRINCIPAL.html">INICIO</a>
+            <a href="INFORMACION.html">INFORMACIÓN</a>
+            <a href="MATERIALES.html">MATERIALES</a>
+            <a href="CONSTRUCCIÓN.html">CONSTRUCCIÓN</a>
+            <a href="REALIZAR-PEDIDO.html">REALIZAR PEDIDO</a>
+        </nav>
+
+
+<!-- TITULO -->
+        <div class="contenedor">
+            <section class="textos-header"> 
+                <hgroup>
+                    <h1>CONSTRUCCIÓN</h1>
+                    <h2>Monitoreo en Línea de Aguas Residuales</h2>
+                </hgroup>
+            </section>
+        </div>
+        
+    
+
+        
+<!-- WAVE DISEÑO -->
+
+        <svg class="wave" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+            <path fill="#fff"  fill-opacity="1" d="M0,288L9.2,261.3C18.5,235,37,181,55,165.3C73.8,149,92,171,111,165.3C129.2,160,148,128,166,144C184.6,160,203,224,222,261.3C240,299,258,309,277,288C295.4,267,314,213,332,170.7C350.8,128,369,96,388,101.3C406.2,107,425,149,443,149.3C461.5,149,480,107,498,96C516.9,85,535,107,554,144C572.3,181,591,235,609,256C627.7,277,646,267,665,224C683.1,181,702,107,720,96C738.5,85,757,139,775,149.3C793.8,160,812,128,831,138.7C849.2,149,868,203,886,208C904.6,213,923,171,942,128C960,85,978,43,997,37.3C1015.4,32,1034,64,1052,101.3C1070.8,139,1089,181,1108,197.3C1126.2,213,1145,203,1163,176C1181.5,149,1200,107,1218,96C1236.9,85,1255,107,1274,128C1292.3,149,1311,171,1329,176C1347.7,181,1366,171,1385,186.7C1403.1,203,1422,245,1431,266.7L1440,288L1440,320L1430.8,320C1421.5,320,1403,320,1385,320C1366.2,320,1348,320,1329,320C1310.8,320,1292,320,1274,320C1255.4,320,1237,320,1218,320C1200,320,1182,320,1163,320C1144.6,320,1126,320,1108,320C1089.2,320,1071,320,1052,320C1033.8,320,1015,320,997,320C978.5,320,960,320,942,320C923.1,320,905,320,886,320C867.7,320,849,320,831,320C812.3,320,794,320,775,320C756.9,320,738,320,720,320C701.5,320,683,320,665,320C646.2,320,628,320,609,320C590.8,320,572,320,554,320C535.4,320,517,320,498,320C480,320,462,320,443,320C424.6,320,406,320,388,320C369.2,320,351,320,332,320C313.8,320,295,320,277,320C258.5,320,240,320,222,320C203.1,320,185,320,166,320C147.7,320,129,320,111,320C92.3,320,74,320,55,320C36.9,320,18,320,9,320L0,320Z"></path>
+          </svg>
+    </header>
+
+
+
+
+<!-- QUE ES EL ARTE -->
+
+    <main>
+        
+        <section class="clientes contenedor">
+            <h2 class="titulo">Nombre</h2>
+            <div class="cards">
+                    <div class="card">
+                        <img src="imagen_arduino.jpg" alt="">
+                        <div class="contenido-texto-card">
+                            <h4>Paso 1: Reunir materiales </h4>
+                            <p>Arduino UNO
+
+<p>Sensor de turbidez (modelo TSD-10, SEN0189 o similar)
+
+<p>Pantalla LCD 16x2 con módulo I2C (recomendado)
+
+<p>Protoboard y jumpers
+
+<p>Pila de 9V
+
+<p>Conector de batería para Arduino
+
+<p>Cable USB (para cargar el programa)</p>
+                        </div>
+                    </div>
+             </div>
+    
+             <h2 class="titulo">Nombre</h2>
+            <div class="cards">
+                
+                    <div class="card">
+                        <img src="imagen_sensorT.jpg" alt="">
+                        <div class="contenido-texto-card">
+                            <h4>Paso 2: Realizar las conexiones del sensor de turbidez</h4>
+                            <p>"VCC" a conectado a:5V del Arduino 
+                            <p>"GND" a conectado a:GND del Arduino 
+                            <p>"A0" a conectado a:Pin A0 del Arduino 
+                            </p>
+                        </div>
+                   </div>
+             </div>
+    
+             <h2 class="titulo">Nombre</h2>
+            <div class="cards">
+                    <div class="card">
+                        <img src="imagen_pantallaLCD.jpg" alt="">
+                        <div class="contenido-texto-card">
+                            <h4>Paso 3: Conectar la pantalla LCD 16x2 (I2C)</h4>
+                            <p>VCC → 5V
+                            <p>GND → GND
+                            <p>SDA → A4
+                            <p>SCL → A5
+                            </p>
+                        </div>
+                    </div>
+
+                     <h2 class="titulo">Nombre</h2>
+            <div class="cards">
+                    <div class="card">
+                        <img src="imagen_pila.jpg" alt="">
+                        <div class="contenido-texto-card">
+                            <h4>Paso 4: Conectar la pila de 9V</h4>
+                            <p>Conector de batería → Jack de 9V del Arduino
+                                (el Arduino regula el voltaje a 5V para los módulos)
+                            </p>No conectar la pila directo a 5V, solo al jack de entrada.
+                            </p>
+                        </div>
+                    </div>
+
+
+
+                    <h2 class="titulo">Nombre</h2>
+            <div class="cards">
+                    <div class="card">
+                        <img src="IMAGEN-COMP.jpg" alt="">
+                        <div class="contenido-texto-card">
+                            <h4>Paso 5: Montar todo en el protoboard</h4>
+                            <p>Ubicar el Arduino al centro.
+                            <p>Sensor en un extremo con su cableado ordenado.
+                            <p>LCD fijada encima o a un lado.
+                            <p>Jumpers conectados correctamente.
+                            <p>Dejar salida USB accesible para cargar programa.
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <h2 class="titulo">Nombre</h2>
+            <div class="cards">
+                    <div class="card">
+                        <img src="imagen_arduino.jpg" alt="">
+                        <div class="contenido-texto-card">
+                            <h4>Paso 6: Cargar el programa en Arduino (lenguaje C)</h4>
+                
+                        </div>
+                    </div>
+
+                    <h2 class="titulo">Nombre</h2>
+            <div class="cards">
+                    <div class="card">
+                        <img src="pila.jpg" alt="">
+                        <div class="contenido-texto-card">
+                            <h4>Paso 7: Alimentar el sistema</h4>
+                            </p>Desconecta el cable USB
+                            </p>Conecta la pila de 9V al Arduino
+                            </p>El Arduino alimentará la pantalla y el sensor
+                            </p>El sistema empieza a leer turbidez inmediatamente
+                            </p>
+                        </div>
+                    </div>
+
+                    <h2 class="titulo">Nombre</h2>
+            <div class="cards">
+                    <div class="card">
+                        <img src="IMAGEN-COMP.jpg" alt="">
+                        <div class="contenido-texto-card">
+                            <h4>Prototipo terminado</h4>
+                            <p>Al seguir estos pasos, tendrás un monitor en línea:
+                            <p>Portátil
+                            <p>Económico
+                            <p>Con medición en tiempo real
+                            <p>Con pantalla local
+                            <p>Listo para usarse en curtiduría, drenaje o laboratorio
+                            </p>
+                        </div>
+                    </div>
+             </div>
+
+
+             
+        </section>
+
+       
+    </main>
+
+
+
+    <BR><BR><BR><BR><BR><BR>
+
+<tender-body>
+<!-- NUEVA ETIQUETA PERSONALIZADA -->
+<tender-box>
+    <img src="https://images.unsplash.com/photo-1518873890627-d4bcf0d69b96?auto=format&fit=crop&w=800&q=60">
+
+    <h2>Monitoreo en Línea de Aguas Residuales</h2>
+    <p>
+        El monitoreo en línea permite medir la calidad del agua en tiempo real.
+        Utiliza sensores para registrar turbidez, aun que tambien se pueden medir otros parámetros, añadiendo otros sensores, sin necesidad de tomar muestras manualmente.
+        Esto ayuda a detectar fallas en el sistema y mantener el control del proceso.
+    </p>
+</tender-box>
+
+
+<script>
+    class TenderBox extends HTMLElement {}
+    customElements.define("tender-box", TenderBox);
+</script>
+</tender-body>
+
+<BR><BR><BR><BR><BR><BR>
+
+<!-- FOOTER -->
+
+    <footer style="color: white; text-align: center;">
+        <div class="contenedor-footer">
+            <div class="content-foo" >
+
+                <nav>
+                    
+                </nav>
+            </div>
+        </div>
+        <BR>
+        
+
+        
+</select>
+        
+            <h4>Diseñadores <br> Villalobos Moya Kenia Arisbeth <br> Gómez Morales Marian Itzel <br> Villanueva Ortega Eder Eduardo</h4>
+
+            <br>
+     
+             <p>FECHA DE PUBLICACION : <time> 2025-11-28</time></p><br>
+     
+        <h2 class="Titulo-final" style="text-align: center;">&copy; 2025 AQUAMONITOR</h2>
+        
+    </footer>
+    
+</body>
+</html>
